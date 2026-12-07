@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: archboard
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/archboard}
+    username: ${DB_USERNAME:archboard}
+    password: ${DB_PASSWORD:archboard}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
